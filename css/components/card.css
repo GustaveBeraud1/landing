@@ -1,0 +1,43 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  flex-basis: 300px;
+  flex-grow: 1;
+  margin: 15px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  background: #0a0a0f;
+  box-shadow: 0 0px 20px rgba(0,200,255,0.15);
+  border: 1px solid rgba(0, 200, 255, 0.2);
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  width: 150px !important;
+  height: 150px !important;
+  object-fit: cover !important;
+  border: 5px solid #00c8ff !important;
+  border-radius: 50%;
+}
+.card div {
+  padding-left: 20px;
+  flex-grow: 1;
+}
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #00c8ff;
+}
+.card p {
+  font-size: 14px;
+  color: #aaa;
+  margin: 0;
+}
+
